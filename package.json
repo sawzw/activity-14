@@ -1,0 +1,18 @@
+{
+  "name": "activity-14-sound-studio",
+  "version": "1.0.0",
+  "main": "expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~5.0.5",
+    "expo": "~54.0.0",
+    "expo-build-properties": "~0.13.2",
+    "expo-av": "~14.0.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-native": "0.76.1",
+    "react-native-web": "^0.20.0"
+  }
+}
